@@ -18,7 +18,7 @@ if (isset($_POST['login'])) {
             header("Location: ../view/dashboard.php");
             exit();
     } else {
-       header("Location:../index.php?error=1");
+       header("Location: ../index.php?error=1");
     }
     $stmt->close();
 }
